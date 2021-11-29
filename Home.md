@@ -5,13 +5,30 @@ Welcome to the hpc-reprohack wiki!
 
 # Timescales
 
-- Event registration & comms: ?
-- Documentation: ?
-- Event: March
+- Event registration & comms: 
+  - Set up hub event
+   - Ask mentors to promote paper submissions
+- Documentation: 
+  - https://sulis-hpc.github.io/
+    - accessing and using the system
+    - recreating computational environment
+      - modules
+      - environments
+      - containers: docker vs singularity
+    - managing code: especially git
+    - managing data. 
+- Event: March: 21 March - 01 April
 
 # Event Format
 
-- Duration
+- Duration: 7 - 10 days
+  - In person kick-off: 1 full day.
+    - training in morning
+    - start hack in afternoon
+  - Closing event: 2 - 3 hrs
+    - Re-group and present progress
+    - Talks
+
 - Face to face time vs asynchronous work
 
 
@@ -37,4 +54,4 @@ Welcome to the hpc-reprohack wiki!
 - Request mentor submissions
 - Request help from mentors
 - Papers with code? https://paperswithcode.com/
-- Papers using VASP - using open source version of package instead
+- Papers using VASP - using open source version or free of package instead
