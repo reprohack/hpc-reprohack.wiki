@@ -11,7 +11,8 @@ The [10-year reproducibility challenge](https://github.com/ReScience/ten-years) 
 
 
 Interest in such an event already: https://twitter.com/ARC_DU/status/1219623154282307587?s=20
-General ReproHack benefits:
+
+## General ReproHack benefits:
 
 ### Benefits to participants:
 
