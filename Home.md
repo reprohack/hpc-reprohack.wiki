@@ -2,6 +2,11 @@ Welcome to the hpc-reprohack wiki!
 
 # Planning
 
+## Support:
+
+- 3-4 Warwick mentors - 10 days time each
+- AK: 15 days
+- Admin support
 
 # Timescales
 
@@ -28,8 +33,9 @@ Welcome to the hpc-reprohack wiki!
   - Closing event: 2 - 3 hrs
     - Re-group and present progress
     - Talks
+  - Drop in support sessions 2-3  1-2 hr sessions in the week
 
-- Face to face time vs asynchronous work
+- Rest of the time asynchronous work
 
 
 # Documentation needs
