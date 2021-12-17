@@ -12,7 +12,10 @@ Welcome to the hpc-reprohack wiki!
 
 - Event registration & comms: 
   - Set up hub event
-   - Ask mentors to promote paper submissions
+  - Ask mentors to promote paper submissions (pre-christmas)
+  - Deadline for papers end of February
+  - Filter out papers which are out of scope before asking students to select
+
 - Documentation: 
   - https://sulis-hpc.github.io/
     - accessing and using the system
