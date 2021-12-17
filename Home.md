@@ -15,6 +15,7 @@ Welcome to the hpc-reprohack wiki!
   - Ask mentors to promote paper submissions (pre-christmas)
   - Deadline for papers end of February
   - Filter out papers which are out of scope before asking students to select
+  - DQ to set up registration for students (immediately in the new year, register before end Jan)
 
 - Documentation: 
   - https://sulis-hpc.github.io/
